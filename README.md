@@ -34,3 +34,7 @@ Developed an interactive Sales Performance Analysis Dashboard using Microsoft Ex
 
 ## Project Outcome
 Created an interactive Excel dashboard with Region, Category and Payment Mode slicers, enabling users to explore sales performance across different business dimensions.
+
+## Dashboard Preview
+
+[View Sales Performance Dashboard (PDF)](Sales_Performance_Dashboard.pdf)
